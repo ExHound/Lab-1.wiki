@@ -121,6 +121,6 @@ grunt.initConfig({
 
 ![Minion](http://octodex.github.com/images/minion.png)
 
-![Alt text](http://octodex.github.com/images/stromtroopercat.jpg "The Stormtroopercat")
+![Alt text](http://octodex.github.com/images/stormtroopercat.png "The Stormtroopercat")
 
 
