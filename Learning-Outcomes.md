@@ -123,6 +123,6 @@ grunt.initConfig({
 
 ![Alt text](http://octodex.github.com/images/stormtroopercat.jpg "The Stormtroopercat")
 
-![Mordred](https://www.google.ie/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj19vqk-7jWAhUFZVAKHUKWCT4QjRwIBw&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Ds350ksjX6ig&psig=AFQjCNFWocd1c1z5wjOBXUPKtw0ZBDSbgg&ust=1506175545115161)
+![Mordred]()
 
 
